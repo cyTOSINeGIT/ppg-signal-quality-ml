@@ -27,23 +27,7 @@ Windows are 8 s long and non-overlapping (1,110 in total). A window is labelled 
 
 ![Summary of results](results.png)
 
-### Figures from the notebook
-
-**Filtering** – raw and band-pass filtered signal for one 8-second simulated window.
-
-![Raw and band-pass filtered PPG](figures/filter_raw_vs_bandpass.png)
-
-**ROC curve** – classifier performance, validated by subject.
-
-![ROC curve](figures/roc.png)
-
-**Feature importance** – which signal-quality features the random forest relies on. Standard deviation ranks highest partly because the simulated artefact scales with each subject's pulse amplitude (see Limitations).
-
-![Feature importance](figures/feature_importance.png)
-
-**Heart-rate error** – mean absolute error for all windows compared with windows accepted by the quality model.
-
-![Heart-rate error](figures/hr_error.png)
+*Panels: A, raw and band-pass filtered signal for one 8-second simulated window; B, ROC curve (cross-validation by subject); C, random forest feature importance; D, heart-rate error for all windows compared with windows accepted by the quality model. Standard deviation ranks highest in C partly because the simulated artefact scales with each subject's pulse amplitude (see Limitations).*
 
 ## Limitations
 - **Simulated data.** The artefacts are easier to separate than real motion artefact, so the metrics are optimistic. The labels come from the same simulator that creates the artefact.
@@ -64,7 +48,6 @@ Windows are 8 s long and non-overlapping (1,110 in total). A window is labelled 
 - `Physio_ML.ipynb` – step-by-step notebook with outputs
 - `ppg_quality_ml.py` – simulation, features and full pipeline
 - `results.png` – summary figure
-- `figures/` – individual plots from the notebook
 - `requirements.txt` – Python packages
 
 ## Run
